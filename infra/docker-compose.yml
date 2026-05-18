@@ -186,7 +186,7 @@ services:
   #  (gRPC :4317). Healthchecks reais; dashboards e datasources provisionados.)
 
   otel-collector:
-    image: otel/opentelemetry-collector-contrib:0.107.0
+    image: otel/opentelemetry-collector-contrib:0.152.0
     profiles: ["core"]
     <<: *restart
     container_name: cashflow-otel-collector
