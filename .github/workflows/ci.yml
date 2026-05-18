@@ -319,7 +319,7 @@ jobs:
 
       - name: Bake + push (4 imagens)
         # docker-bake.hcl publica ghcr.io/${owner}/cashflow-<service>:{sha-<SHA>,latest}
-        uses: docker/bake-action@v5
+        uses: docker/bake-action@v7
         with:
           files: ./docker-bake.hcl
           push: true
