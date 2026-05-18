@@ -105,7 +105,7 @@ jobs:
           awk -v a="$APP_MIN"    'BEGIN{exit !(a+0 >= 80)}' || { echo "::error::Application coverage ${APP_MIN}% < 80% (08-TESTES §7)"; exit 1; }
 
       - name: Upload coverage report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         if: always()
         with:
           name: coverage-report
@@ -113,7 +113,7 @@ jobs:
           retention-days: 14
 
       - name: Upload test results
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         if: always()
         with:
           name: test-results
@@ -156,7 +156,7 @@ jobs:
             -c Release --no-build --logger trx -- xunit.parallelizeAssembly=false
 
       - name: Upload integration test results
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         if: always()
         with:
           name: integration-test-results
