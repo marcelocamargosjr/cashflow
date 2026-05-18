@@ -69,7 +69,7 @@ services:
       retries: 10
 
   mongo:
-    image: mongo:7.0.12
+    image: mongo:8.2.9
     profiles: ["core"]
     <<: *restart
     container_name: cashflow-mongo
