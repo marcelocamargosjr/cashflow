@@ -210,7 +210,7 @@ services:
     # confiamos no port-binding (depends_on não usa otel como gate).
 
   prometheus:
-    image: prom/prometheus:v2.55.0
+    image: prom/prometheus:v3.11.3
     profiles: ["core"]
     <<: *restart
     container_name: cashflow-prometheus
