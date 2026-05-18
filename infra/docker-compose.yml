@@ -252,7 +252,7 @@ services:
       start_period: 30s
 
   tempo:
-    image: grafana/tempo:2.6.0
+    image: grafana/tempo:2.10.5
     profiles: ["core"]
     <<: *restart
     container_name: cashflow-tempo
