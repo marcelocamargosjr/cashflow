@@ -137,7 +137,7 @@
     como dependência de pacotes consumidores. Versões fixas para reprodutibilidade.
   -->
   <ItemGroup Label="Quality analyzers (F7.1)">
-    <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.25.0.139117" />
+    <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.26.0.140279" />
     <PackageVersion Include="Roslynator.Analyzers" Version="4.15.0" />
     <PackageVersion Include="Meziantou.Analyzer" Version="3.0.84" />
   </ItemGroup>
